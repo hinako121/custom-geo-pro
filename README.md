@@ -4,10 +4,6 @@
 
 ---
 
-## 🖼️样式功能预览
-<img width="617" height="1244" alt="屏幕截图 2026-12-07 164744" src="https://github.com/user-attachments/assets/44e4640c-7156-46ca-92d8-76ae4e0cd803" />
-
----
 
 ## ✨ 核心功能
 
@@ -63,6 +59,12 @@
 | **关闭当前网站虚拟定位** | 快速停用当前作用域下的虚拟定位并恢复真实定位 |
 
 ---
+
+## 🖼️样式功能预览
+<img width="300" height="1244" alt="屏幕截图 2026-12-07 164744" src="https://github.com/user-attachments/assets/44e4640c-7156-46ca-92d8-76ae4e0cd803" />
+
+---
+
 
 ## ⚠️ 注意事项与局限
 
