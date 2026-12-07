@@ -61,8 +61,7 @@
 ---
 
 ## 🖼️样式功能预览
-![Uploading 屏幕截图 2026-12-07 172423.png…]()
-
+<img width="300" height="605" alt="屏幕截图 2026-12-07 164744" src="https://github.com/user-attachments/assets/72c09c3f-8431-434b-ae77-4f2f30cbf190" />
 
 ---
 
